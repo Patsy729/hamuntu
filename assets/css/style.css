@@ -1,0 +1,5 @@
+body { background: #f4f7fb; }
+.hero-card { border-radius: 18px; }
+.card { border: 0; border-radius: 18px; }
+.table-responsive { border-radius: 12px; }
+.chat-box { max-height: 400px; overflow-y: auto; background: #fff; border-radius: 12px; padding: 1rem; }
